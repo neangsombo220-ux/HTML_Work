@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sale Banner</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="banner">
+    <div class="yellow-circle"></div>
+
+    <div class="banner-content">
+      <p class="subtitle">LAST CHANCE</p>
+      <h1 class="discount">70%</h1>
+      <h2 class="title">OFF ALL</h2>
+      <p class="attribution">IMAGE FROM <span>FREEPIK</span></p>
+      <a href="#" class="btn-start">START NOW</a>
+    </div>
+
+    <div class="banner-image">
+      <img src="PIC22.png" alt="Shopping Cart with Boxes">
+    </div>
+  </div>
+
+</body>
+</html>
